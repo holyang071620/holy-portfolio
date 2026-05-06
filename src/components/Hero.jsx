@@ -1,7 +1,7 @@
 export default function Hero() {
   return (
-    <section className="relative mx-auto max-w-7xl overflow-hidden px-6 pb-20 pt-24">
-      <div className="pointer-events-none absolute left-4 top-10 hidden h-[520px] w-[420px] opacity-30 lg:block">
+    <section className="relative mx-auto max-w-7xl overflow-hidden px-6 pb-20 pt-20 sm:pt-24">
+      <div className="pointer-events-none absolute left-0 top-6 h-[360px] w-[280px] opacity-20 sm:h-[430px] sm:w-[340px] md:left-2 md:opacity-25 lg:left-4 lg:top-10 lg:h-[520px] lg:w-[420px] lg:opacity-30">
         <svg className="signature-h" viewBox="0 0 420 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path
             className="signature-h-path"
@@ -21,7 +21,7 @@ export default function Hero() {
       </div>
 
       <div className="grid items-center gap-12 lg:grid-cols-2">
-        <div>
+        <div className="relative z-10">
           <p className="mb-4 text-xl font-semibold text-indigo-400">Hello, I&apos;m</p>
           <h1 className="text-6xl font-bold leading-none tracking-tight text-white lg:text-8xl">Holy Obina</h1>
           <h2 className="mt-6 bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-3xl font-semibold text-transparent lg:text-5xl">
@@ -47,7 +47,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative">
+        <div className="relative z-10">
           <div className="absolute -inset-8 rounded-full bg-gradient-to-r from-indigo-500/20 to-violet-500/20 blur-3xl" />
           <div className="relative rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-[0_20px_80px_rgba(2,6,23,0.35)] backdrop-blur-2xl">
             <div className="grid grid-cols-2 gap-4">

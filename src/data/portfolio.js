@@ -29,18 +29,20 @@ export const organizations = [
 ];
 
 export const stackItems = [
-  ["Mobile Application", "Kotlin (Android SDK), Material UI, FusedLocationProviderClient"],
-  ["Map & Routing", "Google Maps SDK, Google Directions API, Real-time Route Visualization"],
-  ["Authentication", "Firebase Authentication, Phone Number OTP Verification"],
-  ["Push Notifications", "Firebase Cloud Messaging (FCM), Real-time Emergency Alerts"],
-  ["SMS Fallback", "Android SmsManager API for offline / fallback emergency messaging"],
-  ["Voice & Accessibility", "Android SpeechRecognizer API, Android TextToSpeech API"],
-  ["Cloud Backend", "Firebase Firestore, Cloud Sync, Realtime Data Architecture"],
-  ["Admin & Monitoring", "Firebase Console, Cloud Logs, Incident Monitoring Dashboard"],
+  ["Mobile App", "Flutter (Dart), Google Maps Platform, google_maps_flutter, Firebase Auth, Firestore, FCM"],
+  ["Map & Routing", "Google Maps Platform, Google Directions API, Geolocator"],
+  ["Authentication", "Firebase Authentication, Phone OTP verification"],
+  ["Push Alerts", "Firebase Cloud Messaging (FCM) for real-time emergency alerts"],
+  ["Voice & Location", "speech_to_text, flutter_tts, geolocator Flutter plugins"],
+  ["Admin Dashboard", "Firebase Console, optional HTML, JavaScript, Firebase JS SDK dashboard"],
+  ["Database", "Cloud Firestore for synced emergency and user data"],
+  ["Dev Tools", "Visual Studio Code, Android Studio SDK/emulator, GitHub, Postman, Figma"],
 ];
 
 export const certifications = [
+  ["Introduction to AI", "Accenture PH03 Google Learning Program - Coursera", "Issued on February 2026"],
   ["Front End Developer", "Simplilearn", "Issued Feb 2026"],
+  ["Project Management", "Accenture PH03 Google Learning Program - Coursera", "Issued on January 2026"],
   ["Cybersecurity: Protecting Learners in the Digital Age", "Technological Institute of the Philippines", "Issued Oct 2025"],
   ["UI/UX Empathy & Design Thinking", "Technological Institute of the Philippines", "Issued Aug 2025"],
   ["Project Management & Agile Methodologies", "Technological Institute of the Philippines", "Issued June 2025"],

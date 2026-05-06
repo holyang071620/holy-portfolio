@@ -1,12 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
-import { stackItems } from "@/data/portfolio";
+import TrackMeSafeModal from "@/components/TrackMeSafeModal";
 
 export default function Projects() {
-  const [isStackOpen, setIsStackOpen] = useState(false);
-
   return (
     <section id="projects" className="w-full border-y border-emerald-100 bg-[linear-gradient(180deg,#f7faf8_0%,#eefcf4_48%,#f8fafc_100%)] text-slate-900">
       <div className="mx-auto max-w-7xl px-6 py-24">
@@ -38,10 +35,10 @@ export default function Projects() {
               <PhonePreview />
               <div className="grid gap-4">
                 {[
-                  ["Live Tracking", "Active GPS route and responder status.", "text-emerald-700", "border-emerald-100"],
-                  ["Safe Route", "Guided path away from danger zones.", "text-emerald-700", "border-emerald-100"],
-                  ["Danger Zone", "Detected risk area and alert priority.", "text-red-600", "border-red-100"],
-                  ["Responder ETA", "Nearest responder calculated by distance.", "text-emerald-700", "border-emerald-100"],
+                ["Live Tracking", "Active GPS route and responder status.", "text-emerald-700", "border-emerald-100"],
+                ["Safe Route", "Guided path away from danger zones.", "text-emerald-700", "border-emerald-100"],
+                ["Danger Zone", "Detected risk area and alert priority.", "text-red-600", "border-red-100"],
+                ["Responder ETA", "Nearest responder calculated by distance.", "text-emerald-700", "border-emerald-100"],
                 ].map(([title, description, color, border]) => (
                   <div key={title} className={`border ${border} bg-white p-5 shadow-sm`}>
                     <p className={`font-semibold ${color}`}>{title}</p>
@@ -64,13 +61,14 @@ export default function Projects() {
               <br />
               Focused on system architecture, UI/UX design, and software implementation
             </p>
+            <TrackMeSafeModal />
 
             <div className="mt-8 grid gap-5">
-              {[
-                ["Secure Authentication", "Firebase Phone Auth with SMS fallback verification for secure and reliable access."],
-                ["Real-time Tracking", "Google Maps SDK, live GPS tracking, Safe Route guidance, and Danger Zone detection."],
-                ["Smart Alerts", "Rule-based AI logic identifies the nearest responder and sends rapid FCM status updates."],
-                ["Admin Dashboard", "SOS monitoring, user management, danger zone reviews, and incident logging."],
+              {[ 
+                ["Secure Authentication", "Firebase Authentication with Phone OTP for reliable access."],
+                ["Real-time Tracking", "Flutter location plugins with Google Maps Platform and route guidance."],
+                ["Smart Alerts", "Firebase Cloud Messaging supports fast emergency alert updates."],
+                ["Admin Monitoring", "Firebase Console and optional web dashboard for emergency data review."],
               ].map(([title, description]) => (
                 <div key={title}>
                   <h4 className="font-semibold text-slate-950">{title}</h4>
@@ -80,40 +78,13 @@ export default function Projects() {
             </div>
 
             <div className="mt-8 grid gap-3 border border-emerald-100 bg-emerald-50/70 p-4 sm:grid-cols-2">
-              {["OTP Auth", "Real-time GPS", "FCM Alerts", "Firestore"].map((item) => (
+              {["Flutter App", "Google Maps", "FCM Alerts", "Cloud Firestore"].map((item) => (
                 <div key={item} className="bg-white px-4 py-3 text-sm font-medium text-emerald-700">
                   {item}
                 </div>
               ))}
             </div>
           </div>
-        </div>
-
-        <div className="mt-10 rounded-[2rem] border border-emerald-100 bg-[linear-gradient(135deg,#ffffff,#f0fdf4)] p-6 shadow-[0_24px_80px_rgba(15,23,42,0.08)]">
-          <button
-            type="button"
-            onClick={() => setIsStackOpen((value) => !value)}
-            className="mx-auto flex items-center gap-3 rounded-full border border-emerald-200 bg-white px-6 py-3 text-sm font-semibold tracking-wide text-emerald-700 shadow-[0_14px_35px_rgba(16,185,129,0.16)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_45px_rgba(16,185,129,0.24)]"
-          >
-            <span className="hidden h-px w-16 bg-emerald-200 sm:block lg:w-24" />
-            <span>TECHNOLOGY STACK</span>
-            <span className={`transition-transform duration-300 ${isStackOpen ? "rotate-45" : ""}`}>+</span>
-            <span className="hidden h-px w-16 bg-emerald-200 sm:block lg:w-24" />
-          </button>
-
-          {isStackOpen && (
-            <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-              {stackItems.map(([title, items]) => (
-                <div
-                  key={title}
-                  className="group rounded-2xl border border-emerald-100 bg-[linear-gradient(135deg,#ffffff,#ecfdf5)] p-5 shadow-[0_14px_35px_rgba(15,23,42,0.06)] transition hover:-translate-y-1 hover:border-emerald-200 hover:shadow-[0_20px_45px_rgba(16,185,129,0.16)]"
-                >
-                  <p className="font-semibold text-emerald-700 transition group-hover:text-emerald-600">{title}</p>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{items}</p>
-                </div>
-              ))}
-            </div>
-          )}
         </div>
       </div>
     </section>
