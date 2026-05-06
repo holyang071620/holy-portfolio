@@ -1,0 +1,17 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" fill="#020617"/>
+  <path d="M158 147H482V295C482 332 459 365 426 381L320 433L214 381C181 365 158 332 158 295V147Z" fill="url(#shield)"/>
+  <text x="320" y="528" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" fill="url(#text)">TrackMeSafe</text>
+  <defs>
+    <linearGradient id="shield" x1="158" y1="147" x2="482" y2="433" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E"/>
+      <stop offset="0.56" stop-color="#D9F43C"/>
+      <stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <linearGradient id="text" x1="125" y1="507" x2="518" y2="507" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E"/>
+      <stop offset="0.55" stop-color="#D9F43C"/>
+      <stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+  </defs>
+</svg>

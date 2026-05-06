@@ -1,0 +1,70 @@
+export default function Hero() {
+  return (
+    <section className="relative mx-auto max-w-7xl overflow-hidden px-6 pb-20 pt-24">
+      <div className="pointer-events-none absolute left-4 top-10 hidden h-[520px] w-[420px] opacity-30 lg:block">
+        <svg className="signature-h" viewBox="0 0 420 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path
+            className="signature-h-path"
+            d="M78 400C116 364 126 300 119 204C112 104 152 72 181 108C214 149 186 216 132 240C166 225 215 221 253 230C284 237 297 252 294 273C297 209 326 112 363 116C405 121 389 205 351 271C316 333 305 384 333 414"
+            stroke="url(#signatureGradient)"
+            strokeWidth="15"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <defs>
+            <linearGradient id="signatureGradient" x1="78" y1="94" x2="345" y2="414" gradientUnits="userSpaceOnUse">
+              <stop stopColor="#818CF8" />
+              <stop offset="1" stopColor="#A78BFA" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div className="grid items-center gap-12 lg:grid-cols-2">
+        <div>
+          <p className="mb-4 text-xl font-semibold text-indigo-400">Hello, I&apos;m</p>
+          <h1 className="text-6xl font-bold leading-none tracking-tight text-white lg:text-8xl">Holy Obina</h1>
+          <h2 className="mt-6 bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-3xl font-semibold text-transparent lg:text-5xl">
+            Aspiring Solutions Architect
+          </h2>
+          <p className="mt-8 max-w-2xl text-xl leading-relaxed text-slate-300">
+            I design and build secure, scalable digital systems that merge software architecture, UI/UX design, and modern
+            development into intuitive user-centered experiences.
+          </p>
+          <div className="mt-10 flex flex-wrap gap-4">
+            <a
+              href="#projects"
+              className="rounded-2xl bg-gradient-to-r from-indigo-500 to-violet-500 px-8 py-4 font-semibold text-white shadow-xl shadow-indigo-500/20 transition hover:scale-105"
+            >
+              View My Work
+            </a>
+            <a
+              href="#"
+              className="rounded-2xl border border-white/10 bg-white/5 px-8 py-4 font-semibold text-white backdrop-blur-xl transition hover:border-indigo-400 hover:text-indigo-300"
+            >
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <div className="relative">
+          <div className="absolute -inset-8 rounded-full bg-gradient-to-r from-indigo-500/20 to-violet-500/20 blur-3xl" />
+          <div className="relative rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-[0_20px_80px_rgba(2,6,23,0.35)] backdrop-blur-2xl">
+            <div className="grid grid-cols-2 gap-4">
+              {[
+                ["Focus", "Solutions Architecture"],
+                ["Design", "UI / UX Systems"],
+                ["Current Direction", "Cloud-Integrated, Human-Centered Digital Solutions"],
+              ].map(([label, value], index) => (
+                <div key={label} className={`rounded-3xl border border-white/10 bg-white/5 p-6 ${index === 2 ? "col-span-2" : ""}`}>
+                  <p className="text-sm text-slate-400">{label}</p>
+                  <h3 className="mt-2 text-lg font-semibold text-white">{value}</h3>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
