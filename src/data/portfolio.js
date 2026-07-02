@@ -2,28 +2,50 @@ export const organizations = [
   {
     name: "GGC",
     years: "2025-Present",
-    role: "General Administrative Board",
-    details: [
-      "Served as part of the general administrative board.",
-      "Oversaw planning, documentation, and internal organizational processes.",
-      "Contributed to decision-making, meetings, and operational improvements.",
-      "Provided leadership and support during major events and initiatives.",
+    roles: [
+      {
+        role: "General Administrative Board",
+        details: [
+          "Served as part of the general administrative board.",
+          "Oversaw planning, documentation, and internal organizational processes.",
+          "Contributed to decision-making, meetings, and operational improvements.",
+          "Provided leadership and support during major events and initiatives.",
+        ],
+      },
+      {
+        role: "IT & Digital Marketing",
+        details: [
+          "Designed and maintained the organization's website using modern UI/UX principles.",
+          "Managed digital marketing initiatives, including Facebook page administration and Meta advertising campaigns.",
+          "Produced digital content, graphics, and promotional materials for church programs and events.",
+          "Improved online visibility and audience engagement across digital platforms.",
+          "Assisted with administrative operations and technology-related initiatives.",
+        ],
+      },
     ],
   },
   {
     name: "Metroworldchild",
     years: "2022-2023",
-    role: "Volunteer Teacher & Program Facilitator",
-    details: ["Assisted in organizing community outreach programs and special events."],
+    roles: [
+      {
+        role: "Volunteer Teacher & Program Facilitator",
+        details: ["Assisted in organizing community outreach programs and special events."],
+      },
+    ],
   },
   {
     name: "New Life",
     years: "2022-2023",
-    role: "Ministry & Administrative Support",
-    details: [
-      "Assisted in church activities, events, and ministry operations.",
-      "Supported administrative tasks, coordination, and communication during events.",
-      "Helped ensure smooth execution of programs and church services.",
+    roles: [
+      {
+        role: "Ministry & Administrative Support",
+        details: [
+          "Assisted in church activities, events, and ministry operations.",
+          "Supported administrative tasks, coordination, and communication during events.",
+          "Helped ensure smooth execution of programs and church services.",
+        ],
+      },
     ],
   },
 ];
@@ -40,12 +62,46 @@ export const stackItems = [
 ];
 
 export const certifications = [
-  ["Introduction to AI", "Accenture PH03 Google Learning Program - Coursera", "Issued on February 2026"],
-  ["Front End Developer", "Simplilearn", "Issued Feb 2026"],
-  ["Project Management", "Accenture PH03 Google Learning Program - Coursera", "Issued on January 2026"],
-  ["Cybersecurity: Protecting Learners in the Digital Age", "Technological Institute of the Philippines", "Issued Oct 2025"],
-  ["UI/UX Empathy & Design Thinking", "Technological Institute of the Philippines", "Issued Aug 2025"],
-  ["Project Management & Agile Methodologies", "Technological Institute of the Philippines", "Issued June 2025"],
+  {
+    title: "Introduction to AI",
+    issuer: "Accenture PH03 Google Learning Program - Coursera",
+    issued: "February 2026",
+    category: "Technology",
+    type: "Course Certificate",
+    image: null,
+  },
+  {
+    title: "Front End Developer",
+    issuer: "Simplilearn",
+    issued: "February 2026",
+    category: "Technology",
+    type: "Course Certificate",
+    image: null,
+  },
+  {
+    title: "Cybersecurity: Protecting Learners in the Digital Age",
+    issuer: "Technological Institute of the Philippines",
+    issued: "October 2025",
+    category: "Security",
+    type: "Professional Certificate",
+    image: null,
+  },
+  {
+    title: "UI/UX Empathy & Design Thinking",
+    issuer: "Technological Institute of the Philippines",
+    issued: "August 2025",
+    category: "Design",
+    type: "Professional Certificate",
+    image: null,
+  },
+  {
+    title: "Project Management & Agile Methodologies",
+    issuer: "Technological Institute of the Philippines",
+    issued: "June 2025",
+    category: "Business",
+    type: "Professional Certificate",
+    image: null,
+  },
 ];
 
 export const designCards = [

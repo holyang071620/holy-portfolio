@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="relative mx-auto max-w-7xl overflow-hidden px-6 pb-20 pt-20 sm:pt-24">
+    <section className="site-hero relative mx-auto max-w-7xl overflow-hidden px-6 pb-20 pt-20 sm:pt-24">
       <div className="pointer-events-none absolute left-0 top-6 h-[360px] w-[280px] opacity-20 sm:h-[430px] sm:w-[340px] md:left-2 md:opacity-25 lg:left-4 lg:top-10 lg:h-[520px] lg:w-[420px] lg:opacity-30">
         <svg className="signature-h" viewBox="0 0 420 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path
@@ -22,14 +22,14 @@ export default function Hero() {
 
       <div className="grid items-center gap-12 lg:grid-cols-2">
         <div className="relative z-10">
-          <p className="mb-4 text-xl font-semibold text-indigo-400">Hello, I&apos;m</p>
-          <h1 className="text-6xl font-bold leading-none tracking-tight text-white lg:text-8xl">Holy Obina</h1>
-          <h2 className="mt-6 bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-3xl font-semibold text-transparent lg:text-5xl">
+          <p className="hero-eyebrow mb-4 text-xl font-semibold text-indigo-400">Hello, I&apos;m</p>
+          <h1 className="hero-title text-6xl font-bold leading-none tracking-tight text-white lg:text-8xl">Holy Obina</h1>
+          <h2 className="hero-subtitle mt-6 bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-3xl font-semibold text-transparent lg:text-5xl">
             Aspiring Solutions Architect
           </h2>
-          <p className="mt-8 max-w-2xl text-xl leading-relaxed text-slate-300">
-            I design and build secure, scalable digital systems that merge software architecture, UI/UX design, and modern
-            development into intuitive user-centered experiences.
+          <p className="hero-copy mt-8 max-w-2xl text-xl leading-relaxed text-slate-300">
+            I design and build secure, scalable digital systems that merge software architecture, UI/UX design, and
+            Web/Mob Development into intuitive user-centered experiences.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <a
@@ -39,8 +39,9 @@ export default function Hero() {
               View My Work
             </a>
             <a
-              href="#"
-              className="rounded-2xl border border-white/10 bg-white/5 px-8 py-4 font-semibold text-white backdrop-blur-xl transition hover:border-indigo-400 hover:text-indigo-300"
+              href="/media/HOLY_OBINA_RESUME.pdf"
+              download
+              className="download-cv-button rounded-2xl border border-white/10 bg-white/5 px-8 py-4 font-semibold text-white backdrop-blur-xl transition hover:border-indigo-400 hover:text-indigo-300"
             >
               Download CV
             </a>
@@ -49,7 +50,7 @@ export default function Hero() {
 
         <div className="relative z-10">
           <div className="absolute -inset-8 rounded-full bg-gradient-to-r from-indigo-500/20 to-violet-500/20 blur-3xl" />
-          <div className="relative rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-[0_20px_80px_rgba(2,6,23,0.35)] backdrop-blur-2xl">
+          <div className="hero-info-card relative rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-[0_20px_80px_rgba(2,6,23,0.35)] backdrop-blur-2xl">
             <div className="grid grid-cols-2 gap-4">
               {[
                 ["Focus", "Solutions Architecture"],

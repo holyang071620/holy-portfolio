@@ -1,67 +1,99 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { organizations } from "@/data/portfolio";
+
+const aboutStats = [
+  ["User-Centered", "Empathy-led design", "Interfaces shaped around real people and clear workflows."],
+  ["Purposeful", "Meaningful systems", "Building tools that support decisions, safety, and community impact."],
+  ["Clear Thinking", "Structured execution", "Turning complex ideas into organized, usable digital experiences."],
+];
 
 export default function About() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
     <section id="about" className="mx-auto max-w-7xl px-6 py-24">
-      <div className="grid items-start gap-10 lg:grid-cols-[0.85fr_1.15fr]">
-        <div className="rounded-3xl border border-white/10 bg-white/5 p-8 shadow-[0_20px_60px_rgba(2,6,23,0.25)] backdrop-blur-xl lg:p-10">
-          <p className="text-sm font-medium text-indigo-400">About Me</p>
-          <h2 className="mt-3 text-3xl font-bold text-white">Building systems with structure, clarity, and purpose.</h2>
-          <p className="mt-5 leading-relaxed text-slate-300">
-            I specialize in designing digital solutions that balance technical depth and user experience. My work sits at
-            the intersection of software architecture, cloud systems, and interface design-creating secure, scalable, and
-            intuitive systems built for real-world use.
-          </p>
-        </div>
-
-        <div className="rounded-3xl border border-white/10 bg-white/5 p-8 shadow-[0_20px_60px_rgba(2,6,23,0.25)] backdrop-blur-xl lg:p-10">
+      <div className="overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-8 text-slate-950 shadow-[0_28px_90px_rgba(15,23,42,0.12)] sm:p-10 lg:p-12">
+        <div className="grid gap-10 lg:grid-cols-[1fr_0.82fr] lg:items-center">
           <div>
-            <p className="text-sm font-medium text-indigo-400">Education</p>
-            <div className="mt-4 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
-              <h3 className="text-xl font-semibold text-white">Technological Institute of the Philippines</h3>
-              <p className="mt-2 text-sm font-medium text-slate-300">BS Information Technology</p>
-              <p className="mt-3 text-sm leading-relaxed text-slate-400">
-                Focused on systems, design, and software architecture.
-              </p>
+            <p className="w-fit rounded-full border border-slate-200 px-4 py-1.5 text-xs font-medium text-slate-500">
+              About me
+            </p>
+            <h2 className="mt-5 max-w-2xl text-4xl font-bold tracking-tight text-slate-950 lg:text-5xl">
+              I build digital experiences that are intuitive, scalable, and truly useful.
+            </h2>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600">
+              I believe great technology begins with understanding people. I combine UI/UX design, front-end development,
+              and systems thinking to transform ideas into intuitive, scalable, and user-centered digital experiences.
+              Every solution I build is designed with clarity, functionality, and real-world impact in mind.
+            </p>
+            <div className="mt-8 h-px w-16 bg-slate-950" />
+            <p className="mt-5 font-serif text-3xl italic text-slate-700">Holy Obina</p>
+          </div>
+
+          <div className="lg:justify-self-end">
+            <div className="overflow-hidden rounded-[1.5rem] border border-slate-200 bg-slate-100 shadow-[0_22px_60px_rgba(15,23,42,0.14)]">
+              <Image
+                src="/media/holy-profile-new.jpg"
+                alt="Holy Obina"
+                width={560}
+                height={560}
+                className="aspect-[4/3] w-full object-cover object-[center_18%]"
+              />
             </div>
           </div>
+        </div>
 
-          <div className="mt-8 border-t border-white/10 pt-8">
-            <button
-              type="button"
-              onClick={() => setIsOpen((value) => !value)}
-              className="flex w-full items-center justify-between rounded-2xl border border-white/10 bg-white/[0.04] px-5 py-4 text-left transition hover:border-indigo-400/50 hover:bg-white/[0.07]"
-            >
-              <span className="text-sm font-medium text-indigo-400">Organizations</span>
-              <span className={`text-2xl leading-none text-indigo-300 transition-transform duration-300 ${isOpen ? "rotate-45" : ""}`}>
-                +
-              </span>
-            </button>
+        <div className="mt-12 grid gap-4 md:grid-cols-3">
+          {aboutStats.map(([label, title, description]) => (
+            <div key={label} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <p className="text-sm font-semibold text-slate-950">{label}</p>
+              <p className="mt-2 text-lg font-bold text-slate-950">{title}</p>
+              <p className="mt-3 text-sm leading-relaxed text-slate-500">{description}</p>
+            </div>
+          ))}
+        </div>
 
-            {isOpen && (
-              <div className="mt-6 space-y-7">
-                {organizations.map((organization, index) => (
-                  <article key={organization.name} className={index < organizations.length - 1 ? "border-b border-white/10 pb-6" : ""}>
-                    <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
-                      <h3 className="text-xl font-semibold text-white">{organization.name}</h3>
-                      <p className="text-sm font-medium text-indigo-300">{organization.years}</p>
+        <div className="mt-10 border-t border-slate-200 pt-8">
+          <button
+            type="button"
+            onClick={() => setIsOpen((value) => !value)}
+            className="flex w-full items-center justify-between rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-left transition hover:border-indigo-200 hover:bg-white"
+          >
+            <span className="text-sm font-semibold text-indigo-600">Organizations</span>
+            <span className={`text-2xl leading-none text-indigo-500 transition-transform duration-300 ${isOpen ? "rotate-45" : ""}`}>
+              +
+            </span>
+          </button>
+
+          {isOpen && (
+            <div className="mt-6 space-y-5">
+              {organizations.map((organization, index) => (
+                <article key={organization.name} className="rounded-2xl border border-slate-200 bg-white p-6">
+                  <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+                    <div>
+                      <h3 className="text-xl font-bold text-slate-950">{organization.name}</h3>
                     </div>
-                    <p className="mt-1 text-sm font-medium text-slate-300">{organization.role}</p>
-                    <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-400">
-                      {organization.details.map((detail) => (
-                        <li key={detail}>{detail}</li>
-                      ))}
-                    </ul>
-                  </article>
-                ))}
-              </div>
-            )}
-          </div>
+                    <p className="text-sm font-semibold text-indigo-500">{organization.years}</p>
+                  </div>
+                  <div className="mt-4 space-y-6">
+                    {organization.roles.map((entry) => (
+                      <div key={`${organization.name}-${entry.role}`}>
+                        <p className="text-sm font-semibold text-slate-600">{entry.role}</p>
+                        <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-500">
+                          {entry.details.map((detail) => (
+                            <li key={`${index}-${entry.role}-${detail}`}>{detail}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </section>

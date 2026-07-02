@@ -3,86 +3,190 @@
 import Image from "next/image";
 import TrackMeSafeModal from "@/components/TrackMeSafeModal";
 
+const keyFeatures = [
+  "AI-powered emergency contact prioritization",
+  "Real-time danger zone detection",
+  "Live location tracking",
+  "Emergency alert system",
+  "Admin dashboard",
+  "Incident monitoring",
+  "Firebase authentication",
+  "Responsive web interface",
+];
+
+const techStack = [
+  "Flutter (Dart)",
+  "Material UI",
+  "Google Maps Platform",
+  "google_maps_flutter",
+  "Google Directions API",
+  "Geolocator",
+  "Firebase Authentication",
+  "Phone OTP",
+  "Firebase Firestore",
+  "Firebase Cloud Messaging",
+  "speech_to_text",
+  "flutter_tts",
+  "Firebase Console",
+  "Firebase JS SDK",
+  "HTML",
+  "JavaScript",
+  "Android Studio",
+  "VS Code",
+  "GitHub",
+  "Postman",
+  "Figma",
+];
+
+const heroFeatures = [
+  ["Real-time Alerts", "bell"],
+  ["AI Contact Priority", "spark"],
+  ["Safe Route Guidance", "shield"],
+  ["Admin Monitoring", "monitor"],
+];
+
+const overviewCards = [
+  ["AI-Powered Contact Prioritization", "spark"],
+  ["Live Location Tracking", "pin"],
+  ["Instant SOS Alerts", "bolt"],
+  ["Admin Monitoring", "monitor"],
+];
+
 export default function Projects() {
   return (
-    <section id="projects" className="w-full border-y border-emerald-100 bg-[linear-gradient(180deg,#f7faf8_0%,#eefcf4_48%,#f8fafc_100%)] text-slate-900">
-      <div className="mx-auto max-w-7xl px-6 py-24">
-        <div className="grid items-center gap-10 rounded-[2rem] border border-emerald-100 bg-white/80 p-6 shadow-[0_24px_80px_rgba(15,23,42,0.08)] lg:grid-cols-[0.78fr_1fr] lg:p-8">
-          <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-            <Image
-              src="/images/trackmesafe-logo.svg"
-              alt="TrackMeSafe logo"
-              width={112}
-              height={112}
-              priority
-              className="h-28 w-28 shrink-0 rounded-[1.75rem] border border-white bg-slate-950 object-cover shadow-[0_24px_70px_rgba(15,23,42,0.20)] lg:-mt-10"
-            />
-            <div>
-              <p className="text-sm font-semibold tracking-wide text-emerald-700">Lead Developer / System Designer</p>
-              <h2 className="mt-3 text-5xl font-bold tracking-tight text-slate-950">Track Me Safe</h2>
-              <h3 className="mt-2 text-4xl font-bold tracking-tight text-emerald-600">GPS & Safety Monitoring System</h3>
-            </div>
-          </div>
-          <p className="text-lg leading-relaxed text-slate-600">
-            Focused on system architecture, UI/UX design, and software implementation for a safety-focused GPS monitoring
-            platform.
-          </p>
-        </div>
-
-        <div className="mt-10 grid items-stretch gap-8 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="border border-emerald-100 bg-white p-6 shadow-[0_24px_80px_rgba(15,23,42,0.09)]">
-            <div className="grid min-h-[430px] items-center gap-8 bg-emerald-50/60 p-8 md:grid-cols-[0.85fr_1fr]">
-              <PhonePreview />
-              <div className="grid gap-4">
-                {[
-                ["Live Tracking", "Active GPS route and responder status.", "text-emerald-700", "border-emerald-100"],
-                ["Safe Route", "Guided path away from danger zones.", "text-emerald-700", "border-emerald-100"],
-                ["Danger Zone", "Detected risk area and alert priority.", "text-red-600", "border-red-100"],
-                ["Responder ETA", "Nearest responder calculated by distance.", "text-emerald-700", "border-emerald-100"],
-                ].map(([title, description, color, border]) => (
-                  <div key={title} className={`border ${border} bg-white p-5 shadow-sm`}>
-                    <p className={`font-semibold ${color}`}>{title}</p>
-                    <p className="mt-1 text-sm text-slate-500">{description}</p>
+    <section id="projects" className="w-full border-y border-slate-900 bg-slate-950 text-white">
+      <div className="mx-auto max-w-7xl px-6 py-20">
+        <div className="overflow-hidden rounded-3xl border border-lime-300/10 bg-[#030b12] shadow-[0_28px_120px_rgba(0,0,0,0.34)]">
+          <div className="relative grid gap-10 overflow-hidden bg-[radial-gradient(circle_at_78%_28%,rgba(217,244,60,0.22),transparent_34%),radial-gradient(circle_at_62%_52%,rgba(34,197,94,0.22),transparent_30%),linear-gradient(135deg,#020617_0%,#061411_58%,#123414_100%)] px-6 py-10 sm:px-10 lg:grid-cols-[0.92fr_1.08fr] lg:px-12 lg:py-14">
+            <div className="capstone-orbit" />
+            <span className="capstone-dot left-[61%] top-[25%]" />
+            <span className="capstone-dot left-[83%] top-[67%]" />
+            <div className="flex flex-col justify-center">
+              <div className="flex flex-wrap items-center gap-3">
+                <p className="w-fit rounded-full border border-lime-300/25 bg-lime-300/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-lime-200">
+                  Capstone Project
+                </p>
+                <p className="w-fit rounded-full border border-white/10 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-white">
+                  Project Lead
+                </p>
+              </div>
+              <h2 className="mt-4 text-5xl font-bold tracking-tight">TrackMeSafe</h2>
+              <h3 className="mt-2 text-4xl font-bold tracking-tight text-lime-300">Emergency Alert System</h3>
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-300">
+                A real-time emergency alert and safety platform that helps users send SOS alerts, share live location,
+                receive safe-route guidance, and coordinate faster emergency response.
+              </p>
+              <div className="mt-8">
+                <TrackMeSafeModal />
+              </div>
+              <div className="mt-8 grid max-w-xl grid-cols-2 gap-3 sm:grid-cols-4">
+                {heroFeatures.map(([item, icon]) => (
+                  <div key={item} className="text-center">
+                    <span className="mx-auto flex h-10 w-10 items-center justify-center rounded-full border border-lime-300/30 bg-lime-300/10 text-lime-200 shadow-[0_0_28px_rgba(217,244,60,0.20)]">
+                      <FeatureIcon name={icon} className="h-5 w-5" />
+                    </span>
+                    <p className="mt-2 text-xs font-medium leading-tight text-slate-200">{item}</p>
                   </div>
                 ))}
               </div>
             </div>
+
+            <div className="relative min-h-[390px]">
+              <div className="capstone-phone-left absolute left-[16%] top-4 rotate-[-7deg]">
+                <PhoneFrame>
+                  <MockContactScreen hero />
+                </PhoneFrame>
+              </div>
+              <div className="capstone-phone-right absolute right-[13%] top-12 rotate-[8deg]">
+                <PhoneFrame>
+                  <SafeRoutePreview />
+                </PhoneFrame>
+              </div>
+            </div>
           </div>
 
-          <div className="border border-emerald-100 bg-white p-8 shadow-[0_24px_80px_rgba(15,23,42,0.09)]">
-            <p className="w-fit rounded-full border border-emerald-200 bg-emerald-50 px-4 py-1 text-xs font-semibold text-emerald-700">
-              Running for Best in Capstone - TIP Manila & TIP QC
-            </p>
-            <h3 className="mt-5 text-4xl font-bold tracking-tight text-slate-950">
-              Track Me Safe - GPS & Safety Monitoring System
-            </h3>
-            <p className="mt-4 leading-relaxed text-slate-600">
-              Lead Developer / System Designer
-              <br />
-              Focused on system architecture, UI/UX design, and software implementation
-            </p>
-            <TrackMeSafeModal />
+          <div className="relative z-10 mx-6 -mt-9 grid gap-4 rounded-2xl border border-white/10 bg-white/8 p-5 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:mx-10 sm:grid-cols-3 lg:mx-12">
+            <AwardItem title="Best Capstone Project" detail="BSIT TIP Manila" />
+            <AwardItem title="2nd Place Overall" detail="TIP Capstone 2026" />
+            <AwardItem title="Recognized for Impact" detail="Innovation, functionality, and real-time safety response." />
+          </div>
 
-            <div className="mt-8 grid gap-5">
-              {[ 
-                ["Secure Authentication", "Firebase Authentication with Phone OTP for reliable access."],
-                ["Real-time Tracking", "Flutter location plugins with Google Maps Platform and route guidance."],
-                ["Smart Alerts", "Firebase Cloud Messaging supports fast emergency alert updates."],
-                ["Admin Monitoring", "Firebase Console and optional web dashboard for emergency data review."],
-              ].map(([title, description]) => (
-                <div key={title}>
-                  <h4 className="font-semibold text-slate-950">{title}</h4>
-                  <p className="text-sm leading-relaxed text-slate-600">{description}</p>
+          <div className="px-6 pb-10 pt-10 sm:px-10 lg:px-12">
+            <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-lime-300">Project Overview</p>
+                <h3 className="mt-3 text-4xl font-bold tracking-tight text-white">
+                  Built to Protect. <span className="text-lime-300">Designed to Respond.</span>
+                </h3>
+                <p className="mt-5 text-sm leading-relaxed text-slate-300">
+                  TrackMeSafe is an integrated safety platform that empowers individuals to act quickly during emergencies
+                  and helps responders monitor, prioritize, and respond efficiently.
+                </p>
+                <p className="mt-4 text-sm leading-relaxed text-slate-300">
+                  It combines AI-assisted contact prioritization, real-time tracking, safe-route guidance, and admin tools
+                  so the right people can receive the right alert at the right time.
+                </p>
+                <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
+                  {overviewCards.map(([item, icon]) => (
+                    <div key={item} className="rounded-2xl border border-white/10 bg-white/5 p-4 text-center">
+                      <span className="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-lime-300/15 text-lime-200">
+                        <FeatureIcon name={icon} className="h-5 w-5" />
+                      </span>
+                      <p className="mt-3 text-xs font-medium leading-tight text-slate-200">{item}</p>
+                    </div>
+                  ))}
                 </div>
-              ))}
+              </div>
+
+              <div className="border-l border-white/10 pl-0 lg:pl-10">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-lime-300">Key Features</p>
+                <div className="mt-5 grid gap-x-8 gap-y-4 sm:grid-cols-2">
+                  {keyFeatures.map((item) => (
+                    <div key={item} className="flex items-center gap-3 text-sm font-medium text-slate-200">
+                      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-lime-300/25 bg-lime-300/10 text-lime-200">
+                        <FeatureIcon name="check" className="h-4 w-4" />
+                      </span>
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
 
-            <div className="mt-8 grid gap-3 border border-emerald-100 bg-emerald-50/70 p-4 sm:grid-cols-2">
-              {["Flutter App", "Google Maps", "FCM Alerts", "Cloud Firestore"].map((item) => (
-                <div key={item} className="bg-white px-4 py-3 text-sm font-medium text-emerald-700">
-                  {item}
-                </div>
-              ))}
+            <div className="mt-10 rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-lime-300">Tech Stack</p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                {techStack.map((item) => (
+                  <div key={item} className="rounded-full border border-white/10 bg-slate-900/80 px-4 py-2 text-sm font-semibold text-slate-200 shadow-sm">
+                    {item}
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="mt-10">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-lime-300">Project Screens</p>
+              <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <ScreenCard title="AI-assisted Contact Selection" description="Smart prioritization of trusted and nearby contacts." tone="red">
+                  <MockContactScreen />
+                </ScreenCard>
+                <ScreenCard title="Safe Route Guidance" description="AI-recommended safer route with map confirmation.">
+                  <SafeRoutePreview compact />
+                </ScreenCard>
+                <ScreenCard title="Admin Dashboard" description="Monitor incidents, users, and response activities.">
+                  <MockAdminScreen />
+                </ScreenCard>
+                <ScreenCard title="Capstone Overview" description="System modules and core functionality.">
+                  <MockOverviewScreen />
+                </ScreenCard>
+              </div>
+            </div>
+
+            <div className="mx-auto mt-10 max-w-3xl rounded-2xl border border-white/10 bg-white/5 px-6 py-5 text-center shadow-[0_14px_40px_rgba(0,0,0,0.18)]">
+              <p className="text-sm font-medium leading-relaxed text-slate-300">
+                TrackMeSafe demonstrates how technology, AI, and real-time data can work together to make communities
+                safer and emergency response faster.
+              </p>
             </div>
           </div>
         </div>
@@ -91,29 +195,177 @@ export default function Projects() {
   );
 }
 
-function PhonePreview() {
+function AwardItem({ title, detail }) {
   return (
-    <div className="mx-auto w-56 bg-slate-950 p-3 shadow-[0_18px_45px_rgba(15,23,42,0.18)]">
-      <div className="min-h-[370px] border border-white/10 bg-slate-900 p-5">
-        <div className="flex items-center justify-between text-xs text-slate-400">
-          <span>9:41</span>
-          <span>LTE</span>
-        </div>
-        <p className="mt-8 text-sm text-slate-300">Hello, User</p>
-        <p className="mt-1 text-xs text-emerald-300">You are Protected</p>
-        <div className="mx-auto mt-10 flex h-28 w-28 items-center justify-center rounded-full border-4 border-red-400 bg-red-500/25 shadow-[0_0_28px_rgba(239,68,68,0.28)]">
-          <span className="text-3xl font-bold text-white">SOS</span>
-        </div>
-        <div className="mt-8 space-y-3">
-          <div className="border border-emerald-400/20 bg-emerald-500/10 p-3">
-            <p className="text-xs text-slate-400">Live Location</p>
-            <p className="text-sm font-semibold text-white">Manila, Philippines</p>
+    <div className="flex items-center gap-4 sm:border-r sm:border-white/10 sm:last:border-r-0">
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-lime-300/15 text-lime-200">
+        <FeatureIcon name={title.includes("2nd") ? "medal" : title.includes("Impact") ? "star" : "trophy"} className="h-5 w-5" />
+      </span>
+      <div>
+        <p className="text-sm font-bold text-white">{title}</p>
+        <p className="mt-1 text-xs leading-relaxed text-slate-300">{detail}</p>
+      </div>
+    </div>
+  );
+}
+
+function PhoneFrame({ children }) {
+  return (
+    <div className="rounded-[2.15rem] border border-white/10 bg-[#050816] p-2 shadow-[0_26px_70px_rgba(0,0,0,0.35)] ring-4 ring-[#070b1d]">
+      {children}
+    </div>
+  );
+}
+
+function ScreenCard({ title, description, children, tone = "emerald" }) {
+  const titleColor = tone === "red" ? "text-red-600" : "text-emerald-700";
+
+  return (
+    <div className="rounded-2xl border border-white/10 bg-white/5 p-3 shadow-[0_14px_35px_rgba(0,0,0,0.20)]">
+      <div className="flex min-h-[240px] items-center justify-center rounded-xl bg-slate-950 p-3">
+        {children}
+      </div>
+      <p className={`mt-3 text-sm font-semibold ${titleColor}`}>{title}</p>
+      <p className="mt-1 text-xs leading-relaxed text-slate-300">{description}</p>
+    </div>
+  );
+}
+
+function SafeRoutePreview({ compact = false }) {
+  return (
+    <div className={`mx-auto w-full ${compact ? "max-w-[132px]" : "max-w-[150px]"} rounded-[1.65rem] bg-slate-950 p-1.5 shadow-[0_18px_45px_rgba(15,23,42,0.22)]`}>
+      <Image
+        src="/images/trackmesafe-safe-route.png"
+        alt="TrackMeSafe safe route confirmation screen"
+        width={201}
+        height={410}
+        className="aspect-[9/19] w-full rounded-[1.3rem] object-cover"
+      />
+    </div>
+  );
+}
+
+function MockContactScreen({ hero = false }) {
+  return (
+    <div className={`w-full ${hero ? "max-w-[152px]" : "max-w-[132px]"} aspect-[9/19] overflow-hidden rounded-[1.55rem] bg-[#111318] p-3 text-white shadow-lg`}>
+      <div className="rounded-lg bg-red-500 p-2 text-[8px] font-semibold leading-tight">Choose recipients for your emergency alert</div>
+      <p className="mt-3 text-[9px] font-semibold text-amber-300">Top 3 Trusted Contacts</p>
+      {["Erry", "User", "sampl"].map((name) => (
+        <div key={name} className="mt-1.5 flex items-center justify-between rounded-lg bg-white/5 p-1.5">
+          <div>
+            <p className="text-[9px] font-semibold">{name}</p>
+            <p className="text-[7px] text-slate-400">09********</p>
           </div>
-          <div className="border border-white/10 bg-white/5 p-3">
-            <p className="text-xs text-slate-400">Nearest Responder</p>
-            <p className="text-sm font-semibold text-emerald-300">ETA: 3 mins</p>
-          </div>
+          <span className="h-2.5 w-2.5 rounded-full border border-slate-500" />
         </div>
+      ))}
+      <p className="mt-2.5 text-[9px] font-semibold text-emerald-400">Top 5 AI Nearby Contacts</p>
+      <div className="mt-1.5 rounded-lg bg-emerald-500/10 p-1.5 text-[8px] text-emerald-100">Holy Obina - 1m</div>
+      <div className="mt-2.5 rounded-lg bg-red-500 p-1.5 text-center text-[9px] font-semibold">Send SOS</div>
+    </div>
+  );
+}
+
+function MockAdminScreen() {
+  return (
+    <div className="w-full max-w-[132px] rounded-[1.25rem] bg-[#101820] p-3 text-white shadow-lg">
+      <div className="rounded-lg bg-sky-500 p-2 text-center text-[10px] font-semibold">Admin Dashboard</div>
+      <div className="mt-3 grid grid-cols-2 gap-2">
+        {["SOS", "Users", "Zones", "Logs"].map((item) => (
+          <div key={item} className="rounded-lg bg-white/8 p-2 text-center">
+            <p className="text-sm font-bold text-emerald-300">{item === "SOS" ? "12" : item === "Users" ? "84" : item === "Zones" ? "9" : "31"}</p>
+            <p className="text-[8px] text-slate-400">{item}</p>
+          </div>
+        ))}
+      </div>
+      <div className="mt-3 space-y-2">
+        <div className="rounded-lg bg-red-500/15 p-2 text-[9px] text-red-100">Active SOS Alert</div>
+        <div className="rounded-lg bg-emerald-500/15 p-2 text-[9px] text-emerald-100">Responder assigned</div>
+        <div className="rounded-lg bg-white/8 p-2 text-[9px] text-slate-300">Incident report logged</div>
+      </div>
+    </div>
+  );
+}
+
+function FeatureIcon({ name, className = "h-5 w-5" }) {
+  const common = {
+    className,
+    fill: "none",
+    stroke: "currentColor",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    strokeWidth: 2,
+    viewBox: "0 0 24 24",
+    "aria-hidden": "true",
+  };
+
+  const paths = {
+    bell: (
+      <>
+        <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9" />
+        <path d="M10 21h4" />
+      </>
+    ),
+    spark: (
+      <>
+        <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" />
+        <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" />
+      </>
+    ),
+    shield: <path d="M12 3l7 3v5c0 4.6-2.9 8.8-7 10-4.1-1.2-7-5.4-7-10V6l7-3z" />,
+    monitor: (
+      <>
+        <rect x="4" y="5" width="16" height="11" rx="2" />
+        <path d="M8 21h8" />
+        <path d="M12 16v5" />
+      </>
+    ),
+    pin: (
+      <>
+        <path d="M12 21s6-5.1 6-11a6 6 0 0 0-12 0c0 5.9 6 11 6 11z" />
+        <circle cx="12" cy="10" r="2" />
+      </>
+    ),
+    bolt: <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />,
+    check: <path d="M20 6L9 17l-5-5" />,
+    trophy: (
+      <>
+        <path d="M8 21h8" />
+        <path d="M12 17v4" />
+        <path d="M7 4h10v4a5 5 0 0 1-10 0V4z" />
+        <path d="M5 5H3v2a3 3 0 0 0 4 2.8" />
+        <path d="M19 5h2v2a3 3 0 0 1-4 2.8" />
+      </>
+    ),
+    medal: (
+      <>
+        <path d="M8 3l4 6 4-6" />
+        <circle cx="12" cy="14" r="5" />
+        <path d="M12 12v4" />
+      </>
+    ),
+    star: <path d="M12 3l2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3z" />,
+  };
+
+  return <svg {...common}>{paths[name]}</svg>;
+}
+
+function MockOverviewScreen() {
+  return (
+    <div className="w-full max-w-[180px] rounded-2xl bg-white p-4 text-slate-950 shadow-lg">
+      <Image
+        src="/images/trackmesafe-logo.svg"
+        alt="TrackMeSafe logo"
+        width={52}
+        height={52}
+        className="h-14 w-14 rounded-2xl bg-slate-950 object-cover"
+      />
+      <p className="mt-4 text-lg font-bold leading-tight">TrackMeSafe</p>
+      <p className="mt-1 text-[10px] font-semibold uppercase tracking-wide text-emerald-700">Emergency Alert System</p>
+      <div className="mt-4 space-y-2">
+        {["SOS Alerts", "Safe Routes", "Admin Monitoring"].map((item) => (
+          <div key={item} className="rounded-lg bg-slate-100 px-3 py-2 text-[10px] font-medium text-slate-700">{item}</div>
+        ))}
       </div>
     </div>
   );

@@ -15,6 +15,9 @@ html {
 
 body {
   min-height: 100vh;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
 }
 
 @layer components {
@@ -64,6 +67,117 @@ body {
     animation: contact-grounded-glow 9s ease-in-out infinite;
   }
 
+  .capstone-orbit {
+    position: absolute;
+    inset: 18px -80px -80px 42%;
+    opacity: 0.55;
+    background:
+      radial-gradient(circle at 72% 42%, rgb(217 244 60 / 0.86) 0 2px, transparent 3px),
+      repeating-radial-gradient(ellipse at 62% 45%, transparent 0 54px, rgb(217 244 60 / 0.16) 55px 56px, transparent 57px 104px);
+    filter: drop-shadow(0 0 22px rgb(217 244 60 / 0.26));
+    animation: capstone-orbit-drift 15s ease-in-out infinite;
+  }
+
+  .capstone-dot {
+    position: absolute;
+    height: 6px;
+    width: 6px;
+    border-radius: 9999px;
+    background: rgb(217 244 60);
+    box-shadow: 0 0 22px rgb(217 244 60 / 0.9);
+    animation: capstone-dot-pulse 3.8s ease-in-out infinite;
+  }
+
+  .capstone-phone-left {
+    animation: capstone-phone-float-left 7s ease-in-out infinite;
+  }
+
+  .capstone-phone-right {
+    animation: capstone-phone-float-right 7.8s ease-in-out infinite;
+  }
+
+}
+
+html.light body {
+  background: rgb(248 250 252);
+  color: rgb(15 23 42);
+}
+
+html.light .site-header {
+  border-color: rgb(226 232 240 / 0.9);
+  background: rgb(255 255 255 / 0.82);
+}
+
+html.light .site-logo,
+html.light .site-header a {
+  color: rgb(15 23 42);
+}
+
+html.light .site-header a:hover {
+  color: rgb(79 70 229);
+}
+
+html.light .hero-title {
+  color: rgb(15 23 42);
+}
+
+html.light .hero-copy {
+  color: rgb(51 65 85);
+}
+
+html.light .hero-eyebrow {
+  color: rgb(79 70 229);
+}
+
+html.light .hero-info-card {
+  border-color: rgb(226 232 240);
+  background:
+    linear-gradient(135deg, rgb(255 255 255 / 0.86), rgb(238 244 255 / 0.78)),
+    radial-gradient(circle at top left, rgb(99 102 241 / 0.12), transparent 36%),
+    radial-gradient(circle at bottom right, rgb(217 244 60 / 0.16), transparent 34%);
+  box-shadow:
+    0 24px 70px rgb(15 23 42 / 0.10),
+    inset 0 1px 0 rgb(255 255 255 / 0.82);
+}
+
+html.light .hero-info-card p {
+  color: rgb(100 116 139);
+}
+
+html.light .hero-info-card h3 {
+  color: rgb(15 23 42);
+}
+
+html.light .theme-toggle {
+  border-color: rgb(203 213 225);
+  background: rgb(248 250 252);
+  color: rgb(30 41 59);
+}
+
+html.light .connect-button {
+  box-shadow: 0 14px 34px rgb(79 70 229 / 0.18);
+}
+
+html.light .download-cv-button {
+  border-color: rgb(199 210 254);
+  background: rgb(255 255 255 / 0.72);
+  color: rgb(67 56 202);
+}
+
+html.light .content-panel {
+  background: linear-gradient(to bottom right, #ffffff, #eef4ff, #f8fafc);
+}
+
+html.light .site-background {
+  background:
+    radial-gradient(circle at top left, rgb(99 102 241 / 0.12), transparent 30%),
+    radial-gradient(circle at top right, rgb(217 244 60 / 0.10), transparent 30%),
+    radial-gradient(circle at bottom, rgb(14 165 233 / 0.10), transparent 35%),
+    linear-gradient(to bottom right, #f8fafc, #eef4ff, #ffffff);
+}
+
+html.light .certificate-card {
+  box-shadow: 0 18px 50px rgb(15 23 42 / 0.07);
 }
 
 @keyframes draw-signature-h-loop {
@@ -166,5 +280,53 @@ body {
   50% {
     opacity: 0.86;
     transform: scale(1.03);
+  }
+}
+
+@keyframes capstone-orbit-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 0.45;
+  }
+
+  50% {
+    transform: translate3d(-14px, 10px, 0) rotate(3deg);
+    opacity: 0.72;
+  }
+}
+
+@keyframes capstone-dot-pulse {
+  0%,
+  100% {
+    transform: scale(0.75);
+    opacity: 0.45;
+  }
+
+  50% {
+    transform: scale(1.35);
+    opacity: 1;
+  }
+}
+
+@keyframes capstone-phone-float-left {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-7deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(-4deg);
+  }
+}
+
+@keyframes capstone-phone-float-right {
+  0%,
+  100% {
+    transform: translateY(0) rotate(8deg);
+  }
+
+  50% {
+    transform: translateY(10px) rotate(5deg);
   }
 }

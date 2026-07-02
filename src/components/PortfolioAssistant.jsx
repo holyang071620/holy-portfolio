@@ -34,7 +34,7 @@ const localResponses = {
 const initialMessage = {
   role: "assistant",
   content:
-    "Hi, I’m Holy’s AI Portfolio Assistant. Ask me about Holy’s skills, Track Me Safe, UI/UX work, cloud interests, experience, education, or contact details.",
+    "Hi, I'm Holy's AI Portfolio Assistant. Ask me about Holy's skills, Track Me Safe, UI/UX work, cloud interests, experience, education, or contact details.",
 };
 
 export function usePortfolioAssistant() {
@@ -104,10 +104,10 @@ function AssistantModal({ isOpen, onClose }) {
       const answer = response.ok ? data.message : data.error;
 
       setIsLoading(false);
-      revealAssistantMessage(answer || "I’m having trouble responding right now. Please try again.");
+      revealAssistantMessage(answer || "I'm having trouble responding right now. Please try again.");
     } catch {
       setIsLoading(false);
-      revealAssistantMessage("I can’t reach the assistant right now. Please try again in a moment.");
+      revealAssistantMessage("I can't reach the assistant right now. Please try again in a moment.");
     }
   }
 
@@ -156,7 +156,7 @@ function AssistantModal({ isOpen, onClose }) {
 
         <header className="flex items-center justify-between border-b border-white/10 px-5 py-4 sm:px-6">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-300">Holy’s AI Portfolio Assistant</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-300">Holy's AI Portfolio Assistant</p>
             <h2 className="mt-1 text-xl font-bold text-white">Ask about skills, projects, and experience</h2>
           </div>
           <button
@@ -190,13 +190,13 @@ function AssistantModal({ isOpen, onClose }) {
         </div>
 
         <div className="border-t border-white/10 p-4 sm:p-5">
-          <div className="mb-4 flex gap-2 overflow-x-auto pb-1">
+          <div className="mb-4 flex flex-wrap gap-2">
             {suggestions.map((suggestion) => (
               <button
                 key={suggestion}
                 type="button"
                 onClick={() => sendLocalSuggestion(suggestion)}
-                className="shrink-0 rounded-full border border-indigo-300/20 bg-indigo-400/10 px-4 py-2 text-xs font-medium text-indigo-100 transition hover:-translate-y-0.5 hover:bg-indigo-400/20"
+                className="rounded-full border border-indigo-300/20 bg-indigo-400/10 px-4 py-2 text-xs font-medium text-indigo-100 transition duration-200 hover:-translate-y-0.5 hover:bg-indigo-400/20 active:translate-y-0 active:scale-95"
               >
                 {suggestion}
               </button>
@@ -220,7 +220,7 @@ function AssistantModal({ isOpen, onClose }) {
                 }
               }}
               rows={1}
-              placeholder="Ask Holy’s assistant..."
+              placeholder="Ask Holy's assistant..."
               className="max-h-32 flex-1 resize-none bg-transparent px-4 py-3 text-sm text-white outline-none placeholder:text-slate-400"
             />
             <button
