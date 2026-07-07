@@ -18,7 +18,7 @@ Work experience:
 1. Cocogen Insurance, Inc. - Frontend Developer / UI-UX Design Intern. Designed intuitive user interfaces and responsive layouts, contributed to frontend development and scalable design systems, improved usability and workflow experiences, and supported modern UI/product improvements.
 2. JEMP Merchandising - Administrative Encoder / Assistant. Handled documentation and inventory management, logistics coordination, and organized workflow support.
 
-Capstone project: Track Me Safe. A GPS-based monitoring and safety monitoring system focused on tracking, security, and real-time monitoring workflows. Holy's role included system design, UI/UX design, frontend development, architecture planning, and API integration. Recognition: Running for Best in Capstone at TIP Manila and TIP QC.
+Capstone project: Track Me Safe. A GPS-based monitoring and safety monitoring system focused on tracking, security, and real-time monitoring workflows. Holy's role included system design, UI/UX design, frontend development, architecture planning, and API integration. Recognition: Track Me Safe was recognized as the Best Capstone Project for BS Information Technology under the College of Computer Studies (CCS) at TIP Manila and was awarded in the 2nd TIP Institution-Wide Capstone Competition, competing against entries from both TIP Manila and TIP Quezon City.
 
 Contact: holyobina@gmail.com, LinkedIn: linkedin.com/in/holyobina.
 `;
