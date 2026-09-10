@@ -39,7 +39,7 @@ export default function Contact() {
             </div>
             <div className="mt-4 rounded-2xl border border-indigo-100 bg-white/80 px-4 py-3 text-center shadow-[0_16px_40px_rgba(79,70,229,0.08)] backdrop-blur">
               <p className="text-sm font-semibold text-slate-900">Holy Twinkle Obina</p>
-              <p className="mt-1 text-xs font-medium text-indigo-500">Aspiring Solutions Architect</p>
+              <p className="mt-1 text-xs font-medium text-indigo-500">Full Stack Developer</p>
             </div>
           </div>
           <div className="text-center lg:text-left">

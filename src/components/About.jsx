@@ -22,12 +22,17 @@ export default function About() {
               About me
             </p>
             <h2 className="mt-5 max-w-2xl text-4xl font-bold tracking-tight text-slate-950 lg:text-5xl">
-              I build digital experiences that are intuitive, scalable, and truly useful.
+              I build digital solutions that are intuitive, scalable, and built for real world impact.
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600">
-              I believe great technology begins with understanding people. I combine UI/UX design, front-end development,
-              and systems thinking to transform ideas into intuitive, scalable, and user-centered digital experiences.
-              Every solution I build is designed with clarity, functionality, and real-world impact in mind.
+              I believe great technology begins with understanding both <strong className="font-semibold text-slate-900">people and problems</strong>. I combine{" "}
+              <strong className="font-semibold text-slate-900">full stack development, UI/UX design, cloud technologies, and systems thinking</strong>{" "}
+              to turn ideas into secure, scalable, and user centered digital solutions.
+            </p>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600">
+              As I continue exploring <strong className="font-semibold text-slate-900">AI and machine learning</strong>, I&apos;m expanding how I approach
+              problem solving from designing intuitive interfaces and building applications to training models and thinking
+              about how different technologies work together as complete systems.
             </p>
             <div className="mt-8 h-px w-16 bg-slate-950" />
             <p className="mt-5 font-serif text-3xl italic text-slate-700">Holy Obina</p>

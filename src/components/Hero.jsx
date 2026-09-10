@@ -25,11 +25,14 @@ export default function Hero() {
           <p className="hero-eyebrow mb-4 text-xl font-semibold text-indigo-400">Hello, I&apos;m</p>
           <h1 className="hero-title text-6xl font-bold leading-none tracking-tight text-white lg:text-8xl">Holy Obina</h1>
           <h2 className="hero-subtitle mt-6 bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-3xl font-semibold text-transparent lg:text-5xl">
-            Aspiring Solutions Architect
+            Full Stack Developer
           </h2>
+          <p className="mt-3 text-sm font-semibold uppercase tracking-[0.2em] text-indigo-300 sm:text-base">
+            Aspiring Solutions Architect
+          </p>
           <p className="hero-copy mt-8 max-w-2xl text-xl leading-relaxed text-slate-300">
-            I design and build secure, scalable digital systems that merge software architecture, UI/UX design, and
-            Web/Mob Development into intuitive user-centered experiences.
+            I design and build secure, scalable digital solutions across web, mobile, UI/UX, cloud, and AI combining
+            technical development with human-centered problem solving.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <a
@@ -53,9 +56,9 @@ export default function Hero() {
           <div className="hero-info-card relative rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-[0_20px_80px_rgba(2,6,23,0.35)] backdrop-blur-2xl">
             <div className="grid grid-cols-2 gap-4">
               {[
-                ["Focus", "Solutions Architecture"],
+                ["Focus", "Software Development & Solutions Architecture"],
                 ["Design", "UI / UX Systems"],
-                ["Current Direction", "Cloud-Integrated, Human-Centered Digital Solutions"],
+                ["Current Direction", "Cloud, AI & Human-Centered Digital Solutions"],
               ].map(([label, value], index) => (
                 <div key={label} className={`rounded-3xl border border-white/10 bg-white/5 p-6 ${index === 2 ? "col-span-2" : ""}`}>
                   <p className="text-sm text-slate-400">{label}</p>

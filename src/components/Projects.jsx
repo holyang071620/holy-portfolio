@@ -52,6 +52,23 @@ const overviewCards = [
   ["Admin Monitoring", "monitor"],
 ];
 
+const eggVisionStack = [
+  "Python",
+  "TensorFlow",
+  "Keras",
+  "MobileNetV2",
+  "Computer Vision",
+  "Machine Learning",
+  "Transfer Learning",
+  "Google Colab",
+];
+
+const eggVisionHighlights = [
+  "AI/ML Model Training",
+  "Image Classification",
+  "Transfer Learning",
+];
+
 export default function Projects() {
   return (
     <section id="projects" className="w-full border-y border-slate-900 bg-slate-950 text-white">
@@ -189,6 +206,73 @@ export default function Projects() {
               </p>
             </div>
           </div>
+        </div>
+
+        <div className="relative isolate mt-10 py-12">
+          <div className="absolute inset-y-0 left-1/2 -z-10 w-screen -translate-x-1/2 bg-[#fff9e8]" />
+        <article className="relative overflow-hidden rounded-3xl border border-amber-200 bg-[#fffdf8] text-slate-900 shadow-[0_24px_80px_rgba(120,53,15,0.12)]">
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-orange-500 via-amber-400 to-yellow-300" />
+          <div className="relative grid lg:grid-cols-[1.04fr_0.96fr]">
+            <div className="flex flex-col justify-center px-6 py-10 sm:px-10 lg:px-12 lg:py-14">
+              <div className="flex flex-wrap items-center gap-3">
+                <p className="w-fit rounded-full border border-orange-200 bg-orange-50 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-orange-700">
+                  Computer Vision Project
+                </p>
+                <span className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Machine Learning</span>
+              </div>
+
+              <h2 className="mt-6 text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">EggVision <span className="text-orange-600">AI</span></h2>
+              <p className="mt-2 text-lg font-semibold text-slate-700">Egg Condition Classification</p>
+              <p className="mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
+                A computer vision project where I trained and evaluated a machine learning model to classify egg images
+                based on their condition. Using transfer learning with MobileNetV2, I built the image-classification
+                pipeline in Python with TensorFlow/Keras and Google Colab—from dataset preparation and image preprocessing
+                to model training, validation, and prediction.
+              </p>
+
+              <div className="mt-7">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-700">Key Highlights</p>
+                <div className="mt-3 flex flex-wrap gap-2.5">
+                  {eggVisionHighlights.map((item) => (
+                    <span key={item} className="rounded-full border border-amber-200 bg-amber-50 px-3.5 py-2 text-xs font-semibold text-slate-700">
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="mt-7 border-t border-amber-200 pt-6">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-slate-500">Tech Stack</p>
+                <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+                  {eggVisionStack.map((item) => (
+                    <span key={item} className="text-xs font-semibold text-slate-600">{item}</span>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div className="relative min-h-[420px] border-t border-amber-200 bg-[#fff7e6] p-5 sm:p-7 lg:min-h-full lg:border-l lg:border-t-0">
+              <div className="relative h-full min-h-[380px] overflow-hidden rounded-2xl border border-amber-200 bg-slate-950 shadow-[0_18px_45px_rgba(120,53,15,0.18)]">
+                <Image
+                  src="/images/eggvision-detection.jpg"
+                  alt="EggVision AI classifying a normal egg through a live camera preview"
+                  fill
+                  sizes="(min-width: 1024px) 43vw, 100vw"
+                  className="object-cover object-[center_60%] transition-transform duration-700 hover:scale-[1.02]"
+                />
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-transparent px-5 pb-5 pt-12">
+                  <div className="flex items-end justify-between gap-4">
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-amber-300">Model Output</p>
+                      <p className="mt-1 text-sm font-medium text-white">Real-time condition prediction</p>
+                    </div>
+                    <span className="rounded-full border border-amber-300/40 bg-amber-300/15 px-3 py-1.5 text-xs font-semibold text-amber-100">Live inference</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
         </div>
       </div>
     </section>

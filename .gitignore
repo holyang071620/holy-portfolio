@@ -18,6 +18,7 @@
 /node_modules
 /.next
 /out
+/backups/
 /public/build
 /public/hot
 /public/storage

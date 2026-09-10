@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Holy Obina | Aspiring Solutions Architect",
+  title: "Holy Obina | Full Stack Developer",
   description:
-    "Portfolio of Holy Obina, an aspiring solutions architect focused on secure systems, UI/UX design, and software implementation.",
+    "Portfolio of Holy Obina, a full stack developer focused on software development, solutions architecture, cloud, AI, and human-centered digital solutions.",
   keywords: [
     "Holy Obina",
     "Solutions Architect",
@@ -14,9 +14,9 @@ export const metadata = {
   ],
   authors: [{ name: "Holy Obina" }],
   openGraph: {
-    title: "Holy Obina | Aspiring Solutions Architect",
+    title: "Holy Obina | Full Stack Developer",
     description:
-      "Secure, scalable digital systems merging software architecture, UI/UX design, and modern development.",
+      "Secure, scalable digital solutions across web, mobile, UI/UX, cloud, and AI.",
     type: "website",
   },
 };
